@@ -1,0 +1,285 @@
+/* Estilos personalizados para Swagger UI - Lista de Bodas API */
+
+/* Header principal */
+.swagger-ui .topbar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-bottom: 3px solid #5a67d8;
+}
+
+.swagger-ui .topbar .download-url-wrapper {
+    display: none;
+}
+
+/* Logo y título */
+.swagger-ui .topbar-wrapper {
+    position: relative;
+}
+
+.swagger-ui .topbar-wrapper::before {
+    content: "💒 Lista de Bodas API";
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 20px;
+    display: inline-block;
+}
+
+/* Información general */
+.swagger-ui .info {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-left: 4px solid #667eea;
+    border-radius: 8px;
+}
+
+.swagger-ui .info .title {
+    color: #2d3748;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.swagger-ui .info .description {
+    color: #4a5568;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Secciones de operaciones */
+.swagger-ui .opblock-tag {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px 8px 0 0;
+    padding: 15px 20px;
+    margin-top: 20px;
+}
+
+.swagger-ui .opblock-tag:hover {
+    background: linear-gradient(135deg, #ed64a6 0%, #e53e3e 100%);
+}
+
+/* Operaciones individuales */
+.swagger-ui .opblock {
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.swagger-ui .opblock .opblock-summary {
+    border-radius: 8px;
+    padding: 15px 20px;
+}
+
+/* Métodos HTTP con colores mejorados */
+.swagger-ui .opblock.opblock-get .opblock-summary {
+    background: rgba(97, 175, 254, 0.1);
+    border: 1px solid #61affe;
+}
+
+.swagger-ui .opblock.opblock-post .opblock-summary {
+    background: rgba(73, 204, 144, 0.1);
+    border: 1px solid #49cc90;
+}
+
+.swagger-ui .opblock.opblock-put .opblock-summary {
+    background: rgba(252, 161, 48, 0.1);
+    border: 1px solid #fca130;
+}
+
+.swagger-ui .opblock.opblock-delete .opblock-summary {
+    background: rgba(249, 62, 62, 0.1);
+    border: 1px solid #f93e3e;
+}
+
+/* Botones de método HTTP */
+.swagger-ui .opblock .opblock-summary-method {
+    font-weight: bold;
+    border-radius: 6px;
+    min-width: 80px;
+    text-align: center;
+}
+
+/* Modelos */
+.swagger-ui .model-box {
+    background: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.swagger-ui .model .model-title {
+    color: #2d3748;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Parámetros */
+.swagger-ui .parameters-col_description input[type="text"] {
+    border-radius: 6px;
+    border: 1px solid #cbd5e0;
+    padding: 8px 12px;
+}
+
+.swagger-ui .parameters-col_description input[type="text"]:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    outline: none;
+}
+
+/* Botón Execute */
+.swagger-ui .btn.execute {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.swagger-ui .btn.execute:hover {
+    background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Respuestas */
+.swagger-ui .responses-wrapper {
+    margin-top: 20px;
+}
+
+.swagger-ui .response .response-col_status {
+    font-weight: bold;
+}
+
+.swagger-ui .response .response-col_status .response-status {
+    padding: 4px 8px;
+    border-radius: 4px;
+    color: white;
+}
+
+/* Códigos de respuesta con colores específicos */
+.swagger-ui .response .response-col_status .response-status[data-code^="2"] {
+    background: #48bb78;
+}
+
+.swagger-ui .response .response-col_status .response-status[data-code^="4"] {
+    background: #ed8936;
+}
+
+.swagger-ui .response .response-col_status .response-status[data-code^="5"] {
+    background: #f56565;
+}
+
+/* Textarea para respuestas */
+.swagger-ui .responses-table .response-col_description textarea {
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    font-family: 'Monaco', 'Consolas', 'Courier New', monospace;
+}
+
+/* Try it out */
+.swagger-ui .btn.try-out__btn {
+    background: #4fd1c7;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+}
+
+.swagger-ui .btn.try-out__btn:hover {
+    background: #38b2ac;
+}
+
+/* Clear button */
+.swagger-ui .btn.btn-clear {
+    background: #fc8181;
+    border: none;
+    border-radius: 6px;
+    color: white;
+}
+
+.swagger-ui .btn.btn-clear:hover {
+    background: #f56565;
+}
+
+/* Highlighting sintaxis */
+.swagger-ui .highlight-code {
+    background: #2d3748;
+    color: #e2e8f0;
+    border-radius: 6px;
+    padding: 15px;
+    font-family: 'Monaco', 'Consolas', 'Courier New', monospace;
+}
+
+/* Esquemas expandibles */
+.swagger-ui .model-toggle {
+    font-size: 12px;
+    font-weight: bold;
+    color: #667eea;
+    cursor: pointer;
+}
+
+.swagger-ui .model-toggle:hover {
+    color: #5a67d8;
+}
+
+/* Footer personalizado */
+.swagger-ui::after {
+    content: "Lista de Bodas API - Desarrollado con ♥ para la gestión de eventos";
+    display: block;
+    text-align: center;
+    padding: 20px;
+    color: #718096;
+    font-style: italic;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 30px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .swagger-ui .info .title {
+        font-size: 24px;
+    }
+    
+    .swagger-ui .opblock-tag {
+        font-size: 16px;
+        padding: 12px 15px;
+    }
+    
+    .swagger-ui .opblock .opblock-summary {
+        padding: 12px 15px;
+    }
+}
+
+/* Animaciones suaves */
+.swagger-ui .opblock {
+    transition: all 0.3s ease;
+}
+
+.swagger-ui .opblock:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Scrollbar personalizada */
+.swagger-ui ::-webkit-scrollbar {
+    width: 8px;
+}
+
+.swagger-ui ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.swagger-ui ::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 4px;
+}
+
+.swagger-ui ::-webkit-scrollbar-thumb:hover {
+    background: #5a67d8;
+}
